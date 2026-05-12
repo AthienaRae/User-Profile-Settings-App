@@ -4,11 +4,11 @@ import android.content.Context
 import android.content.SharedPreferences
 import android.os.Bundle
 import android.widget.Button
-import android.widget.RadioButton
 import android.widget.RadioGroup
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.content.edit
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.google.android.material.textfield.TextInputEditText
@@ -72,13 +72,12 @@ class MainActivity : AppCompatActivity() {
         val biography = etBiography.text.toString()
         val selectedColourId = rgFavouriteColour.checkedRadioButtonId
 
-        with(sharedPreferences.edit()) {
+        sharedPreferences.edit {
             putString("name", name)
             putString("email", email)
             putString("age", age)
             putString("biography", biography)
             putInt("favourite_colour_id", selectedColourId)
-            apply()
         }
 
         Toast.makeText(this, "Profile Saved Successfully!", Toast.LENGTH_SHORT).show()

@@ -1,3 +1,14 @@
 <resources>
     <string name="app_name">User Profile Settings</string>
+    <string name="user_profile_settings">User Profile Settings</string>
+    <string name="name_hint">Name</string>
+    <string name="email_hint">Email</string>
+    <string name="age_hint">Age</string>
+    <string name="favourite_colour">Favourite Colour</string>
+    <string name="colour_red">Red</string>
+    <string name="colour_green">Green</string>
+    <string name="colour_blue">Blue</string>
+    <string name="biography_hint">Biography</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="profile_saved">Profile Saved Successfully!</string>
 </resources>
